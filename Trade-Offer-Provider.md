@@ -2,7 +2,7 @@ Trade offer providers connect villager professions to their [trade offers](Trade
 
 Trade offer providers are stored in the `datapatched/trade_offer_providers` folder of the `data/(namespace)` folder. This means that a trade offer with the identifier `foo:bar` is stored in `data/foo/datapatched/trade_offer_providers/bar.json`.
 
-### Where you place a trade offer provider is *very important*.
+**Where you place a trade offer provider is *very important*.**
 
 - For a vanilla villager profession, the identifier of the trade offer provider should be `datapatched:(profession name)`. For example, the Librarian finds its trades from the `datapatched:librarian` provider.
 - For a modded villager profession, the identifier of the trade offer provider should be the identifier of the profession. For example, a modded profession with the id `bumblezone:beekeper` finds its trades from the `bumblezone:beekeeper` provider.
