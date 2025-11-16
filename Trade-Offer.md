@@ -41,7 +41,7 @@ The `base` offer is.. the basic offer. How shocking.
 
 The `condition` offer only provides a trade if a predicate / loot condition is fulfilled.
 
-```
+```json
 {
   "type": "datapatched:condition",
   "condition": {
