@@ -1,4 +1,4 @@
-Trade offer providers connect villager professions to their [trade offers](Trade-Offers).
+Trade offer providers connect villager professions to their [trade offers](Trade-Offer).
 
 Trade offer providers are stored in the `datapatched/trade_offer_providers` folder of the `data/(namespace)` folder. This means that a trade offer with the identifier `foo:bar` is stored in `data/foo/datapatched/trade_offer_providers/bar.json`.
 
