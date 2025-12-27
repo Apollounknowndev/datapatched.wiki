@@ -16,3 +16,5 @@ In addition, Datapatched adds a new predicate / loot condition for checking vill
   ]
 }
 ```
+
+On top of all of this, preexisting modded trades will continue to work even though they are not data-driven! If you wish to disable them, set `override_modded_trades` to `true` in the corresponding `trade_set` file.
